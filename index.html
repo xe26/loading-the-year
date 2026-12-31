@@ -345,7 +345,7 @@ button:focus-visible{outline:3px solid #E66A19;outline-offset:3px}
     const x = R * Math.cos(a), y = R * Math.sin(a);
     el.fill.style.strokeDashoffset = LEN * (1 - ring);
     el.earth.setAttribute('transform', `translate(${x.toFixed(3)} ${y.toFixed(3)}) scale(${EARTH})`);
-    el.spin.setAttribute('transform', `translate(${(139 + t * 15) % 200} 0)`);
+    el.spin.setAttribute('transform', `translate(${(139 + t * 8) % 200} 0)`);
     el.light.setAttribute('transform', `rotate(${a * 180 / Math.PI - 90})`);
     el.gloss.setAttribute('opacity', (.78 + .14 * breath).toFixed(3));
     el.sun.setAttribute('transform', `scale(${(1 + .018 * breath).toFixed(4)})`);
